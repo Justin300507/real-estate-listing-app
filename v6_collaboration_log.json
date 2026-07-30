@@ -1,0 +1,91 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "Discover and showcase properties with detailed listings and photos.",
+      "data": {
+        "features": 6,
+        "user_stories": 6,
+        "must_have": [
+          "Property Listings",
+          "Property Detail View",
+          "Add/Edit Listings"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "13 endpoints across 4 files",
+      "data": {
+        "endpoints": 13
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture for the Real Estate Listing App is generally well-structured, adhering to FastAPI conventions and the specified product requ",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 6,
+        "pagination_required": 2
+      }
+    },
+    {
+      "agent": "qa",
+      "decision": "qa_review_complete",
+      "rationale": "QA score: 75/100",
+      "data": {
+        "score": 75,
+        "blockers": [
+          "No pagination on list endpoints",
+          "Missing endpoints for favorite properties and contacting agents"
+        ]
+      }
+    },
+    {
+      "agent": "security",
+      "decision": "security_review_complete",
+      "rationale": "Security score: 70/100",
+      "data": {
+        "score": 70
+      }
+    },
+    {
+      "agent": "code_review",
+      "decision": "code_review_complete",
+      "rationale": "Maintainability: 65/100",
+      "data": {
+        "maintainability_score": 65
+      }
+    },
+    {
+      "agent": "performance",
+      "decision": "performance_review_complete",
+      "rationale": "Performance score: 65/100",
+      "data": {
+        "score": 65
+      }
+    },
+    {
+      "agent": "frontend_critic",
+      "decision": "frontend_critic_complete",
+      "rationale": "Design score: 72/100",
+      "data": {
+        "score": 72
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 72/100",
+      "data": {
+        "total_time": 129.22,
+        "can_export": true
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
